@@ -1,0 +1,3 @@
+﻿registro_id,fecha,nombre,medio_contacto,tipo_solicitud,detalle,estado
+EJEMPLO-001,2026-12-10,Cliente de ejemplo 1,contacto-ejemplo1@example.com,Consulta de producto,Pregunta ficticia por cuadernos,Ejemplo - no real
+EJEMPLO-002,2026-12-10,Cliente de ejemplo 2,3000000000 (ficticio),Solicitud de copias,Consulta ficticia por servicio de fotocopiado,Ejemplo - no real
